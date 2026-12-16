@@ -1,0 +1,3 @@
+ALTER TABLE `mahasiswa`
+	ADD COLUMN `kode_prodi` VARCHAR(50) NULL DEFAULT NULL AFTER `kode_jurusan`,
+	ADD COLUMN `ipk` DECIMAL(3,2) NULL DEFAULT NULL AFTER `kode_prodi`;
